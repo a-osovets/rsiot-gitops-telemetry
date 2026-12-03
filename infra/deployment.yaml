@@ -30,7 +30,7 @@ spec:
     spec:
       containers:
         - name: telemetry
-          image: telemetry:local-v1
+          image: telemetry:missing-revision
           ports:
             - containerPort: 8106
           envFrom:
