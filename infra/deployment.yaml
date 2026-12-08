@@ -30,7 +30,7 @@ spec:
     spec:
       containers:
         - name: telemetry
-          image: telemetry:local-v1
+          image: ghcr.io/a-osovets/telemetry:8ba9fafa52c802f090388753da38ec2cb8ee370f
           ports:
             - containerPort: 8106
           envFrom:
