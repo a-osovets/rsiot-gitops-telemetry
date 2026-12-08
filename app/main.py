@@ -8,7 +8,7 @@ APP_NAME = os.getenv("APP_NAME", "telemetry")
 APP_VERSION = os.getenv("APP_VERSION", "dev")
 STU_ID = os.getenv("STU_ID", "unset")
 STU_VARIANT = os.getenv("STU_VARIANT", "unset")
-MESSAGE = "telemetry v1"
+MESSAGE = "telemetry v2"
 ALERT_THRESHOLD_C = 30.0
 
 app = FastAPI(title="SmartHome telemetry")
